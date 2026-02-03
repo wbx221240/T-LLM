@@ -8,7 +8,7 @@ from models.DLinear import DLinear
 from timm.models.layers import trunc_normal_
 import torch.nn.functional as F
 
-# Hidden states: [bs, nc, hd]
+
 class InputHead(nn.Module):
     def __init__(self, input_dim, word_embedding, hidden_dim=768, num_heads=12, num_encoder_layers=1):
         super(InputHead, self).__init__()

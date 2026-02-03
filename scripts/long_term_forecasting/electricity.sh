@@ -1,6 +1,5 @@
 export CUDA_VISIBLE_DEVICES=0,1
 
-
 seq_len=96
 model=T-LLM
 exp_name=T-LLM

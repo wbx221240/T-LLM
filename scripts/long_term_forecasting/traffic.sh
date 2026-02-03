@@ -1,6 +1,4 @@
 export CUDA_VISIBLE_DEVICES=0,1
-export HF_ENDPOINT=https://hf-mirror.com
-
 
 seq_len=96
 model=T-LLM
