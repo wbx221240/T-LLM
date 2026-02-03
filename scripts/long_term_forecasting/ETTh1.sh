@@ -1,5 +1,4 @@
 export CUDA_VISIBLE_DEVICES=0,1
-export PROMPT_TOKEN=True
 
 seq_len=96
 model=T-LLM
