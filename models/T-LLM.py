@@ -258,7 +258,7 @@ class Model(nn.Module):
     
         self.task_name = configs.task_name
     
-        self.textual_branch = AccustumGPT2Model.from_pretrained('../gpt2', output_attentions=True, output_hidden_states=True)  # loads a pretrained GPT-2 base model
+        self.textual_branch = AccustumGPT2Model.from_pretrained('openai-community/gpt2', output_attentions=True, output_hidden_states=True)  # loads a pretrained GPT-2 base model
         self.textual_branch.h = self.textual_branch.h[:configs.gpt_layers]
         self.textual_branch = get_peft_model(self.textual_branch, peft_config)
 
@@ -308,7 +308,7 @@ class Model(nn.Module):
         outputs_text += outputs_text1
         intermidiate_feat_text = tuple(map(lambda t: t.unsqueeze(dim=0), intermidiate_feat_text))
         
-        aggregated_feat_text = [intermidiate_feat_text[0].squeeze(dim=0)] # embedding feature
+        aggregated_feat_text = [intermidiate_feat_text[0].squeeze(dim=0)] 
 
         
 
