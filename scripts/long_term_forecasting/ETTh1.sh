@@ -1,13 +1,6 @@
 export CUDA_VISIBLE_DEVICES=0,1
 export PROMPT_TOKEN=True
-###
- # @Author: wangbingxu 221240001@smail.nju.edu.cn
- # @Date: 2025-10-27 23:21:51
- # @LastEditors: wbx221240 221240001@smail.nju.edu.cn
- # @LastEditTime: 2026-02-02 14:40:17
- # @FilePath: \CALF\scripts\long_term_forecasting\ETTh1.sh
- # @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
-### 
+
 seq_len=96
 model=T-LLM
 task_name=long_term_forecast

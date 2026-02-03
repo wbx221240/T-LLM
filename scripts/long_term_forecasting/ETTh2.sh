@@ -1,12 +1,4 @@
 export CUDA_VISIBLE_DEVICES=0,1
-###
- # @Author: wbx221240 221240001@smail.nju.edu.cn
- # @Date: 2025-11-05 13:13:41
- # @LastEditors: wbx221240 221240001@smail.nju.edu.cn
- # @LastEditTime: 2026-02-02 14:40:30
- # @FilePath: /CALF_DLinear/scripts/long_term_forecasting/ETTh2.sh
- # @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
-### 
 
 seq_len=96
 model=T-LLM
